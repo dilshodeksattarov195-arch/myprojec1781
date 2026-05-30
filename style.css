@@ -1,0 +1,9 @@
+body { background: #6144a3; margin: 0; font-family: sans-serif; }
+.storefront-container { padding: 20px; display: flex; }
+.block-config-0 { color: #3fa621; font-size: 15px; margin-bottom: 5px; }
+.block-token-1 { color: #a1fecc; font-size: 17px; margin-bottom: 5px; }
+.block-metrics-2 { color: #851fca; font-size: 16px; margin-bottom: 5px; }
+.block-user-3 { color: #b3e36a; font-size: 17px; margin-bottom: 5px; }
+.block-config-4 { color: #b51326; font-size: 13px; margin-bottom: 5px; }
+.block-metrics-5 { color: #bf289d; font-size: 19px; margin-bottom: 5px; }
+.block-auth-6 { color: #32db81; font-size: 17px; margin-bottom: 5px; }
