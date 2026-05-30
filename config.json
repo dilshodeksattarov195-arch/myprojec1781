@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "emaildender",
+        "uuid": 5927168,
+        "checksum": "kkyav"
+    },
+    "settings": {
+        "retries": 4,
+        "enabled": true,
+        "mode": "staging"
+    }
+}
